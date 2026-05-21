@@ -22,7 +22,6 @@
 - [Supported exchanges](#supported-exchanges)
 - [Project layout](#project-layout)
 - [Use cases](#use-cases)
-- [Related projects](#related-projects)
 - [FAQ](#faq)
 - [Contributing](#contributing)
 
@@ -245,7 +244,7 @@ Extensible to any exchange with a REST/WS API. Commonly used with:
 ## Project layout
 
 ```
-crypto-liquidity-ai-trading-bot/
+crypto-liquidity-sniper/
 ├── app.js                 # entry point
 ├── config.default.jsonc   # config template
 ├── package.json
@@ -266,15 +265,6 @@ crypto-liquidity-ai-trading-bot/
 - **Quant research** — Order book and liquidity analysis.  
 - **AI/ML strategy dev** — Use liquidity events as features or triggers.  
 - **Market microstructure** — Study gaps, walls, and sweep behavior.
-
----
-
-## Related projects
-
-Part of the same AI trading bot suite:
-
-- [Crypto Futures AI Trading Bot](https://github.com/asonglin/crypto-futures-ai-trading-bot) — AI trading bot for funding arbitrage and smart-money monitoring
-- [Cross-Exchange AI Arbitrage Bot](https://github.com/asonglin/cross-exchange-ai-arbitrage-bot) — AI trading bot for CEX/DEX spread detection and execution
 
 ---
 
