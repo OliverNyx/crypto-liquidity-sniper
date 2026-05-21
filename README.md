@@ -143,7 +143,7 @@ The codebase separates **data** (`modules/`, exchange APIs), **analysis** (`trad
 Run the main app with Node:
 
 ```bash
-git clone https://github.com/asonglin/crypto-liquidity-ai-trading-bot.git && cd crypto-liquidity-ai-trading-bot
+git clone https://github.com/OliverNyx/crypto-liquidity-sniper.git && cd crypto-liquidity-sniper
 npm install
 ```
 
