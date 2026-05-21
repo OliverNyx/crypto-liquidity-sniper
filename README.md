@@ -189,8 +189,8 @@ Signals you can get: *stop-loss clusters*, *sudden order book vacuum*, *liquidit
 ## Installation
 
 ```bash
-git clone https://github.com/asonglin/crypto-liquidity-ai-trading-bot.git
-cd crypto-liquidity-ai-trading-bot
+git clone https://github.com/OliverNyx/crypto-liquidity-sniper.git
+cd crypto-liquidity-sniper
 ```
 
 **Quick start (Node)** — main engine:
