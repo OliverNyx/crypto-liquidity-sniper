@@ -70,10 +70,10 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/Adamant-im/adamant-tradebot.git"
+    "url": "git+https://github.com/OliverNyx/crypto-liquidity-sniper.git"
   },
   "bugs": {
-    "url": "https://github.com/Adamant-im/adamant-tradebot/issues"
+    "url": "https://github.com/OliverNyx/crypto-liquidity-sniper/issues"
   },
   "homepage": "https://marketmaking.app"
 }
